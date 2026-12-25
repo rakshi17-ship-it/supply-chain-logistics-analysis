@@ -1,0 +1,4 @@
+delivery_status,total_records,total_sales,total_profit,avg_profit,profit_margin
+Advance shipping,41592,7656338.75,935225.28,22.49,12.22
+Late delivery,98977,18082555.3,2140051.68,21.62,11.83
+Shipping on time,32196,5905771.03,731143.67,22.71,12.38
