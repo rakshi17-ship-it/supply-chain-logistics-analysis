@@ -1,6 +1,3 @@
-# supply-chain-logistics-analysis
-End-to-end Supply Chain and Logistics Performance Analysis using Python, PostgreSQL and Power BI.
-
 # Supply Chain & Logistics Performance Analysis
 
 ## Project Overview
